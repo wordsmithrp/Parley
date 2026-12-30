@@ -1,0 +1,32 @@
+<Bindings>
+  <Binding name="PARLEY_BOX" header="PARLEY" category="ADDONS">
+    Parley_Toggle()
+  </Binding>
+  <Binding name="PARLEY_TYPE" category="ADDONS">
+    Parley_Type()
+  </Binding>
+  <Binding name="PARLEY_NEXT" category="ADDONS">
+    Parley_Next()
+  </Binding>
+  <Binding name="PARLEY_LINE1" category="ADDONS">
+    Parley_Line(1)
+  </Binding>
+  <Binding name="PARLEY_LINE2" category="ADDONS">
+    Parley_Line(2)
+  </Binding>
+  <Binding name="PARLEY_LINE3" category="ADDONS">
+    Parley_Line(3)
+  </Binding>
+  <Binding name="PARLEY_LINE4" category="ADDONS">
+    Parley_Line(4)
+  </Binding>
+  <Binding name="PARLEY_LINE5" category="ADDONS">
+    Parley_Line(5)
+  </Binding>
+  <Binding name="PARLEY_LINE6" category="ADDONS">
+    Parley_Line(6)
+  </Binding>
+  <Binding name="PARLEY_CRY" category="ADDONS">
+    Parley_Cry()
+  </Binding>
+</Bindings>

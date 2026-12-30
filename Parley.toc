@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: |cffe8d27aParley|r
+## Notes: Speak a line with every blessing, cry out in battle, and talk to the Horde in letters they can read.
+## X-Credits: Letter tables from PVPTaunt and FactionTranslator, used with permission
+## Author: Gorm Wordsmith
+## Version: 1.4.0
+## SavedVariablesPerCharacter: ParleyCharDB
+## AddonCompartmentFunc: Parley_Toggle
+## Category: Roleplay
+
+Tongue.lua
+Core.lua
+Speak.lua
+Triggers.lua
+Barks.lua
+Voices.lua
+Cries.lua
+Blessings.lua
+Widgets.lua
+Box.lua
+Editor.lua
+CriesEditor.lua
+BlessingsEditor.lua
