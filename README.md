@@ -6,7 +6,7 @@ A roleplay addon for **World of Warcraft: Forever**. Speak a line with every ble
 
 ## Install
 
-1. Download `Parley-v1.4.0.zip` from the [Releases](../../releases) page. (The green **Code** button also works, but then rename the unzipped `Parley-main` folder to `Parley`.)
+1. **[Download Parley 1.4.0](https://github.com/wordsmithrp/Parley/raw/main/download/Parley-v1.4.0.zip)** and unzip it.
 2. Put the `Parley` folder in `World of Warcraft\_forever_\Interface\AddOns`.
 3. If you have a `BlessingsOfTheRoad` folder there, delete it. Parley does its job.
 4. Close the game fully and start it again.
